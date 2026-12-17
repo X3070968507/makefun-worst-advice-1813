@@ -11,8 +11,8 @@ import os
 import sys
 
 LINE = (
-    "Dad said 'never pay a plumber, YouTube it' - I flooded the "
-    "kitchen, paid two plumbers, and now own a very expensive mop."
+    "Mum said 'never go to bed angry' - I stayed up till 4am winning "
+    "the argument, lost the girlfriend, and won custody of a houseplant."
 )
 
 MAX_CHARS = 140
